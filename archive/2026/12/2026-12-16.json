@@ -1,58 +1,6 @@
 {
   "date": "2026-12-16",
-  "count": 3,
+  "count": 0,
   "method": "public-search-rss-plus-keyless-public-embed",
-  "items": [
-    {
-      "tweet_id": "2127372346793050555",
-      "url": "https://x.com/promptsref/status/2127372346793050555",
-      "author": "promptsref",
-      "text": "What if ukiyo-e collided with cyberpunk? 🔥 Try this Oriental Futurism style: splashing ink, crimson vs cyan, golden accents, cherry blossoms, and explosive motion. Full prompt in the comments 👇 --sref 2040989065 #midjourney #sref",
-      "published_at": "Mon Nov 30 12:01:06 +0000 2026",
-      "discovered_by": [
-        "web:site:x.com \"AI prompt\""
-      ],
-      "likes": 7,
-      "reposts": 1,
-      "replies": 1,
-      "views": 401,
-      "score": 40.13,
-      "preview_url": "https://pbs.twimg.com/media/HYXx295XEAAKYqR.jpg?name=orig",
-      "preview_path": "assets/2026-12-16/2127372346793050555.jpg"
-    },
-    {
-      "tweet_id": "2131815956716695747",
-      "url": "https://x.com/Kremhead/status/2131815956716695747",
-      "author": "Kremhead",
-      "text": "v9 output, HD + MJ’s in-house 4k upscale Carolina’s prompt: gyroid minimal surface sculpture in porous bone white ceramic, interconnected tunnels, matte texture, dark studio backdrop, raking light, heavy film texture with hasselblad type of shot --profile ligu8wr::3.8 --profile cvg8icc::6.5 --stylize 400 --chaos 20 #Midjourney #AIart",
-      "published_at": "Sat Dec 12 18:18:25 +0000 2026",
-      "discovered_by": [
-        "web:site:x.com \"image prompt\" Midjourney"
-      ],
-      "likes": 3,
-      "reposts": 1,
-      "replies": 2,
-      "views": 383,
-      "score": 33.94,
-      "preview_url": "https://pbs.twimg.com/media/HZW7S-EbYAAi_hj.jpg?name=orig",
-      "preview_path": "assets/2026-12-16/2131815956716695747.jpg"
-    },
-    {
-      "tweet_id": "2132529653868810512",
-      "url": "https://x.com/EndFolding79421/status/2132529653868810512",
-      "author": "EndFolding79421",
-      "text": "KEEP IT SIMPLE! – Simple Music Video Prompt Testing I wanted to see how well Seedance 2.0 could handle music video generation using extremely simple prompts. For each test, I provided only a character sheet of the person I wanted to sing and a sample audio track. Prompts used: Standing on an iceberg, music video, lip sync @audio. On a stage in a crowded bar, lip sync @audio. Standing in a ring of fire at night, music video, lip sync @audio. The purpose of this test was to see how much Seedance could accomplish on its own with minimal direction and to help others who struggle with prompting for AI music videos. Sometimes, keeping it simple is all you need. Note: Seedance will sometimes change the lyrics from the original audio.",
-      "published_at": "Mon Dec 14 17:34:24 +0000 2026",
-      "discovered_by": [
-        "web:site:x.com \"video prompt\" AI"
-      ],
-      "likes": 2,
-      "reposts": 0,
-      "replies": 1,
-      "views": 205,
-      "score": 30.62,
-      "preview_url": "https://pbs.twimg.com/amplify_video_thumb/2132528163762708481/img/2OpjjVnvce-462xp.jpg",
-      "preview_path": "assets/2026-12-16/2132529653868810512.jpg"
-    }
-  ]
+  "items": []
 }
