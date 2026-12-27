@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-27",
+  "count": 2,
+  "method": "public-search-rss-plus-keyless-public-embed",
+  "items": [
+    {
+      "tweet_id": "2136178848177717483",
+      "url": "https://x.com/denispodd_17/status/2136178848177717483",
+      "author": "denispodd_17",
+      "text": "making AI girls with Muse is easy making the same girl across different videos, outfits, angles and expressions is the tricky part here's the workflow i've been testing: 1. create your master character portrait 2. generate a multi angle reference sheet 3. generate a facial expression sheet 4. use image to video with a permanent identity lock 5. describe movements with exact timestamps the trick is to stop prompting \"beautiful realistic girl\" and start directing her like an actual human tutorial + prompt below 🧵",
+      "published_at": "Thu Dec 24 19:15:00 +0000 2026",
+      "discovered_by": [
+        "web:site:x.com \"video prompt\" AI"
+      ],
+      "likes": 752,
+      "reposts": 90,
+      "replies": 19,
+      "views": 233815,
+      "score": 57.48,
+      "preview_url": "https://pbs.twimg.com/amplify_video_thumb/2136129326043336704/img/Wai1o7TZu4egG-dW.jpg",
+      "preview_path": "assets/2026-12-27/2136178848177717483.jpg"
+    },
+    {
+      "tweet_id": "2136929087725707740",
+      "url": "https://x.com/abs_crea8or/status/2136929087725707740",
+      "author": "abs_crea8or",
+      "text": "3. Reverse Engineer a Video For videos, you need to go beyond describing a single frame. Upload the video (or selected frames) and use this prompt: \"Act as an expert cinematographer, film director and AI video prompt engineer. Analyze this video shot by shot. Break down: Scene description and environment. Subject appearance and movements. Camera movements: Pan, tilt, zoom, dolly, tracking and handheld movement. Shot types: Close-up, medium shot, wide shot and establishing shot. Lighting and shadows. Subject actions and body movements. Transitions between scenes. Background activity and environmental details. Cinematography and visual style. Timing, pacing and sequence of events. Create a detailed, chronological video generation prompt that recreates the original video as closely as possible. Include timestamps, camera directions, subject movements, transitions and sound design where applicable. Do not invent actions that are not visible in the reference.\"",
+      "published_at": "Sat Dec 26 20:56:11 +0000 2026",
+      "discovered_by": [
+        "web:site:x.com \"video prompt\" AI"
+      ],
+      "likes": 7,
+      "reposts": 1,
+      "replies": 0,
+      "views": 714,
+      "score": 30.03,
+      "preview_url": "",
+      "preview_path": ""
+    }
+  ]
+}
